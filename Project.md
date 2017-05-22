@@ -1,8 +1,10 @@
 # **Project Name:** UrbanEat -a restaurant finder!
  
-### **Problem Statement:** An end user or a restaurant owner spends a lot of resources to find/ build a shared platform for both the end users and restaurant owners, which provides information about different restaurants in a city and allows end users to access the information, write reviews for the restaurants, and rate the restaurants. With individual websites for each restaurant makes it cumbersome for end users to compare two different restaurants based on the reviews provided by users and the ratings of the restaurants.
+### **Problem Statement:** 
+An end user or a restaurant owner spends a lot of resources to find/ build a shared platform for both the end users and restaurant owners, which provides information about different restaurants in a city and allows end users to access the information, write reviews for the restaurants, and rate the restaurants. With individual websites for each restaurant makes it cumbersome for end users to compare two different restaurants based on the reviews provided by users and the ratings of the restaurants.
 
-### **Proposed Solution:** The website/project is a restaurant search service which publishes crowd sourced reviews about restaurants. It provides information and reviews on restaurants given by the end users, where the restaurant does not have its own website. The service will have three different human users namely: Admin, End Users, and Restaurant Owners.
+### **Proposed Solution:** 
+The website/project is a restaurant search service which publishes crowd sourced reviews about restaurants. It provides information and reviews on restaurants given by the end users, where the restaurant does not have its own website. The service will have three different human users namely: Admin, End Users, and Restaurant Owners.
 
 **Admin:** Admin is one of the users of the service provided in the proposed solution. The goals of Admin Users are to basically moderate the service platform. The specific goals of Admin users are:
 1.	**Update/Delete a Restaurant:** An Admin has the sole right to update/delete a restaurant if the restaurant fails to follow the agreement between the service provider and the restaurant owner.
