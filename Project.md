@@ -53,7 +53,8 @@ Relationships with domain objects:
 2.	Restaurant owner can view restaurants
 
 ### Domain Objects:
-1.	**Restaurant Profiles:** Gives information of restaurants such as:…
+1.	**Restaurant Profiles:** 
+Gives information of restaurants such as Restaurant's name, address, image.
 
 A Restaurant Profile’s relationship with other objects
 •	A restaurant can have many reviews
