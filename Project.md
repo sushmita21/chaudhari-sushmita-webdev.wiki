@@ -16,6 +16,7 @@ The website/project is a restaurant search service which publishes crowd sourced
 The relations of Admin with other users are:
 1.	View all users
 2.	Delete user/s
+
 Relationship of Admin with domain objects
 1.	Admin can view/ delete an end user profile
 2.	Admin can view/delete a review
@@ -31,6 +32,7 @@ Relationship of Admin with domain objects
 
 Relationship with other users:
 1.	End User can follow a Restaurant Owner
+
 Relationship with domain objects:
 1.	End user can search for restaurant profiles
 2.	End user can write reviews
@@ -45,6 +47,7 @@ Relationship with domain objects:
 
 Relations with other users: 
 1.	Restaurant Owner can follow other users.
+
 Relationships with domain objects:
 1.	Restaurant owner can view reviews
 2.	Restaurant owner can view restaurants
