@@ -43,7 +43,7 @@ Relationship with domain objects:
 
 2.	Follow other users: A Restaurant Owner can follow other Users.
 
-3.	Upload: A Restaurant Owner can update profile of the restaurant
+3.	Update: A Restaurant Owner can update profile of the restaurant
 
 Relations with other users: 
 1.	Restaurant Owner can follow other users.
