@@ -1,1 +1,1 @@
-![Class diagram](https://github.com/sushmita21/Start1/blob/master/Class-Diagram.png)
+![Class diagram](https://github.com/sushmita21/Start1/blob/master/class-diagram.png)
