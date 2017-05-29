@@ -1,2 +1,5 @@
 ![Class diagram](https://github.com/sushmita21/Start1/blob/master/class-diagram1.png)
-In the propsed solution
+In the proposed solution for a restaurant searching and reviewing application, there are three users namely: **Admin**, **End User **and** Restaurant Owners**. As shown in the class diagram, Admin which is a type of User has an association with End User and has functions such as : Delete a Review, Delete a User and Update a Review.
+The End User can write reviews for restaurants on the application platform; they can also update/delete the reviews written by them.An End User can write reviews for many restaurants.
+Also, End User can follow another End User shown in the diagram by the follows interface. Restaurant owners can also follow other end users. The operations for Restaurant owners are: Update a Restaurant Profile and follow another End User.
+Restaurant is a domain object that has many attributes: Name, location, address, cost, etc. A restaurant can has many reviews and Each reviewer/end user can write many reviews depicting the **many to many relationship** in the diagram.
