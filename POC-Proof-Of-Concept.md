@@ -10,7 +10,7 @@ Zomato APIs give you access to the freshest and most exhaustive information for 
 
 3. Use the Zomato Foodie Index to show great areas to dine in a city
 
-### Link### http://localhost:3000/poc/
+### Link http://localhost:3000/poc/
 
 Description of the Experiment:
 
