@@ -13,3 +13,7 @@ In the main page, you can find links for Register and Login. Also, you can find 
 Users can register and will be directed to the loggedIn page.
 
 Also, the prototype for writing reviews can be seen in the details page of the Restaurant which comes after a user clicks on the Restaurant.![](https://github.com/sushmita21/Start1/blob/master/restaurant-review.png)
+
+
+The list of Restaurant can be seen in the following view: 
+![](https://github.com/sushmita21/Start1/blob/master/restaurant-list.png)
