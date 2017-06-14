@@ -1,4 +1,4 @@
-**# Prototype for Project:**
+**Prototype for Project:**
 
 In this prototype you can find user to user relations, user to domain relationships. You can also see that the development has started for Login, Register, Restaurant List Viewer and Restaurant Details Pages
 
@@ -6,8 +6,9 @@ The Home Page for the Restaurant App![Home Page](https://github.com/sushmita21/S
 
 In the main page, you can find links for Register and Login. Also, you can find the search bar for restaurants.
 
-The Login and Register Pages:
+### The Login and Register Pages:
 ![](https://github.com/sushmita21/Start1/blob/master/restaurant-loginpage.png)
+![](https://github.com/sushmita21/Start1/blob/master/restaurant-log.png)
 
 Users can register and will be directed to the loggedIn page.
 
