@@ -2,6 +2,7 @@
 **1)A user related to another user, e.g., a fan follows their favorite cricket player, a manager gives an employee a raise, an airbnb guest leaves a message for their host, etc.**
 
 Step 1. Log in as an end user, for eg alice/alice.
+
 Step 2. Search for a cuisine in the search bar, for eg. indian.
 Step 3. In the details page of the restaurant the user chooses, click on Reviews. 
 Step 4. Click on the user who has reviewed the restaurant, for eg. bob
